@@ -1,6 +1,6 @@
 # SpecSkill — AI Spec Interviewer
 
-A skill/command for Claude Code, Codex, OpenCode, and GitHub Copilot that **interviews you to produce exhaustive, implementation-ready software specifications** in the style of RFC documents and the [OpenAI Symphony SPEC.md](https://github.com/openai/symphony/blob/main/SPEC.md).
+A skill/command for Claude Code, Codex, OpenCode, and GitHub Copilot CLI that **interviews you to produce exhaustive, implementation-ready software specifications** in the style of RFC documents and the [OpenAI Symphony SPEC.md](https://github.com/openai/symphony/blob/main/SPEC.md).
 
 The skill asks structured questions across 10 interview phases — covering system purpose, domain model, workflows, configuration, error handling, observability, and more — then generates a spec detailed enough to build from without any further clarification.
 
@@ -83,18 +83,23 @@ help me spec out a distributed task queue
 
 ### GitHub Copilot CLI
 
-Copy the skill file to the Copilot skills directory:
+Copy the skill into its own subdirectory under the Copilot skills directory (the file must be named `SKILL.md`):
 
 ```bash
-mkdir -p ~/.config/github-copilot/skills
-cp copilot-skill.md ~/.config/github-copilot/skills/spec.md
+mkdir -p ~/.copilot/skills/spec
+cp copilot-skill.md ~/.copilot/skills/spec/SKILL.md
 ```
+
+If Copilot CLI is already running, reload skills with `/skills reload`.
 
 **Usage:** Invoke the skill in your Copilot CLI session:
 ```
 write a spec for my service
 ```
-or trigger it with phrases like "create a spec", "spec out", "generate a specification".
+or use phrases like "create a spec", "spec out", "generate a specification". You can also invoke it explicitly:
+```
+Use the /spec skill to write a spec for my service
+```
 
 ---
 

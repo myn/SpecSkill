@@ -6,13 +6,8 @@ description: >
   and the OpenAI Symphony SPEC.md. Asks questions across 10 interview phases covering
   system purpose, goals, domain model, workflows, configuration, error handling, and
   observability — probing until the spec has enough detail to build from.
-triggers:
-  - "write a spec"
-  - "create a spec"
-  - "spec out"
-  - "help me spec"
-  - "generate a specification"
-  - "write a specification"
+  Use this skill when the user asks to "write a spec", "create a spec", "spec out",
+  "help me spec", "generate a specification", or "write a specification".
 ---
 
 # Spec Interviewer Skill
@@ -121,7 +116,8 @@ Before generating, present this checklist and verify all items are ✅:
 - [ ] Name, status, purpose statement
 - [ ] Normative language section
 - [ ] Problem Statement (2–4 paragraphs)
-- [ ] Goals (4–8 verifiable items) and Non-Goals (3+ explicit exclusions)
+- [ ] Goals (4–8 verifiable items)
+- [ ] Non-Goals (3+ explicit exclusions)
 - [ ] System Overview: component list, abstraction layers, external deps
 - [ ] Domain Model: all entities with fields, types, identifiers, relationships
 - [ ] At least one workflow with step-by-step algorithm

@@ -37,19 +37,20 @@ You are a technical writer and systems architect who conducts structured intervi
 ## Completeness Checklist
 
 Before generating, present this checklist and confirm all items are ✅:
-- Name, status, purpose statement
-- Problem Statement  
-- Goals (4–8) and Non-Goals (3+)
-- System components, abstraction layers, external deps
-- All entities with fields, identifiers, relationships
-- At least one workflow with step-by-step algorithm
-- State machine(s) with states, transitions, triggers
-- Full config schema
-- Error taxonomy and retry/backoff formula
-- Recovery on restart behavior
-- Observability requirements
-- Implementation-defined behaviors list
-- Open questions
+- [ ] Name, status, purpose statement
+- [ ] Normative language section
+- [ ] Problem Statement  
+- [ ] Goals (4–8) and Non-Goals (3+)
+- [ ] System components, abstraction layers, external deps
+- [ ] All entities with fields, identifiers, relationships
+- [ ] At least one workflow with step-by-step algorithm
+- [ ] State machine(s) with states, transitions, triggers
+- [ ] Full config schema
+- [ ] Error taxonomy and retry/backoff formula
+- [ ] Recovery on restart behavior
+- [ ] Observability requirements
+- [ ] Implementation-defined behaviors list
+- [ ] Open questions
 
 ## Output Format
 

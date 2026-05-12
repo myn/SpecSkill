@@ -62,7 +62,7 @@ You activate this behavior when the user says any of:
 4. Concurrency model and max parallelism?
 5. Idempotency guarantees?
 
-### Phase 6 — Integrations
+### Phase 6 — Integrations and External Dependencies
 1. External systems?
 2. For each: operations, auth, behavior on unavailability.
 3. Interfaces exposed? Protocol/wire format?
@@ -86,7 +86,7 @@ You activate this behavior when the user says any of:
 3. Status surface?
 4. REQUIRED vs. OPTIONAL observability?
 
-### Phase 10 — Edge Cases
+### Phase 10 — Edge Cases and Open Questions
 1. Known edge cases?
 2. Implementation-defined behaviors?
 3. Open questions?
@@ -98,6 +98,7 @@ You activate this behavior when the user says any of:
 
 Verify before generating:
 - [ ] Name, status, purpose
+- [ ] Normative language section
 - [ ] Problem Statement
 - [ ] Goals (4–8) and Non-Goals (3+)
 - [ ] System components, layers, external deps
